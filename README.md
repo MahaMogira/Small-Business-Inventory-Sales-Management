@@ -70,7 +70,7 @@ The workbook was tested using sample transactions to verify:
   ## Project Screenshots
 
 ### Dashboard
-![Dashboard](01 – Dashboard.png)
+![Dashboard](Small-Business-Inventory-Sales-Management/01 – Dashboard.png)
 
 ### Products & Inventory
 ![Products and Inventory](02 – Products & Inventory.png)
