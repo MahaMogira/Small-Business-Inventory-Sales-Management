@@ -67,6 +67,22 @@ The workbook was tested using sample transactions to verify:
 - Cost of goods sold and gross profit calculations.
 - Dashboard KPI accuracy.
 - Low-stock and negative-stock alerts.
+  ## Project Screenshots
+
+### Dashboard
+![Dashboard](01 – Dashboard.png)
+
+### Products & Inventory
+![Products and Inventory](02 – Products & Inventory.png)
+
+### Sales Management
+![Sales Management](02 – Products & Inventory.png)
+
+### Expense Tracking
+![Expense Tracking](04 – Expenses)
+
+### Purchases Management
+![Expense Tracking](05 – Purchases)
 
 ## Notes
 
