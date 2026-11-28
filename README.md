@@ -70,19 +70,19 @@ The workbook was tested using sample transactions to verify:
   ## Project Screenshots
 
 ### Dashboard
-![Dashboard](Small-Business-Inventory-Sales-Management/01 – Dashboard.png)
+![Dashboard](Dashboard.png)
 
 ### Products & Inventory
-![Products and Inventory](02 – Products & Inventory.png)
+![Products and Inventory](Products.png)
 
 ### Sales Management
-![Sales Management](02 – Products & Inventory.png)
+![Sales Management](Sales.png)
 
 ### Expense Tracking
-![Expense Tracking](04 – Expenses)
+![Expense Tracking](Expenses.png)
 
 ### Purchases Management
-![Expense Tracking](05 – Purchases)
+![Expense Tracking](Purchases.png)
 
 ## Notes
 
